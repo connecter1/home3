@@ -1,0 +1,11 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "description": "a",
+  "main": "app.js",
+  "repository": "https://github.com/connecter1/home3.git",
+  "author": "rafayel nikoghosyan",
+  "license": "MIT",
+  "private": true,
+  "type": "module"
+}
